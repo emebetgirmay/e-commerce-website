@@ -1,5 +1,5 @@
 
-import { FaMobileAlt, FaDesktop, FaCamera, FaGamepad, FaHeadphones, FaStopwatch } from "react-icons/fa";
+import { FaMobileAlt, FaDesktop, FaCamera, FaHeadphones, FaStopwatch } from "react-icons/fa";
 
 
 
