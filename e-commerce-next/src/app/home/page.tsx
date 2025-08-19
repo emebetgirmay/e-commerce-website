@@ -21,13 +21,13 @@ const HomePage = () => {
                 <div className="flex w-[100%] ">
                     <div className=" text-[20px] py-10 text-lg leading-[40px] px-30">
                         <ul>
-                            <li><Link className="gap-4 flex" href="/"> Woman's Fashion <FaChevronDown className="my-3" /> </Link></li>
-                            <li><Link className="gap-10 flex" href="/"> Men's Fashion <FaChevronDown className="my-3" /></Link></li>
+                            <li><Link className="gap-4 flex" href="/"> Woman&apos;s Fashion <FaChevronDown className="my-3" /> </Link></li>
+                            <li><Link className="gap-10 flex" href="/"> Men&apos;s Fashion <FaChevronDown className="my-3" /></Link></li>
                             <li><Link href="/">Electronics</Link></li>
                             <li><Link href="/">Home & Lifestyle</Link></li>
                             <li><Link href="/"> Medicine</Link></li>
                             <li><Link href="/"> Sports & Outdoor</Link></li>
-                            <li><Link href='/'>Baby's & Toys</Link></li>
+                            <li><Link href='/'>Baby&apos;s & Toys</Link></li>
                             <li><Link href='/'>Groceries & Pets</Link></li>
                             <li><Link href="/"> Health & Beauty</Link></li>
                         </ul>
